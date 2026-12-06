@@ -1,3 +1,5 @@
+**Live Interactive App:** https://cng-guard-predictive-ai-baxhjgddzwfntq4zvbxqso.streamlit.app
+**Technical Report (PDF):** `./cng_predictive_maintenance_report.pdf`
 # 🛡️ CNG-Guard AI: Physics-Informed Predictive Maintenance for 200-Bar CNG Systems
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://cng-guard-predictive-ai-baxhjgddzwfntq4zvbxqso.streamlit.app)

@@ -1,4 +1,9 @@
-# 🛡️ CNG-Guard AI: Predictive Maintenance for High-Pressure CNG Systems
+# 🛡️ CNG-Guard AI: Physics-Informed Predictive Maintenance for 200-Bar CNG Systems
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://cng-guard-predictive-ai-baxhjgddzwfntq4zvbxqso.streamlit.app)
+[![Technical Report](https://img.shields.io/badge/IEEE_Paper-PDF_Report-blue)](./cng_predictive_maintenance_report.pdf)
+
+**Live Interactive Simulator:** [Launch CNG-Guard AI Dashboard](https://cng-guard-predictive-ai-baxhjgddzwfntq4zvbxqso.streamlit.app)
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![Scikit-Learn](https://img.shields.io/badge/ML-Scikit--Learn%20%7C%20SciPy-orange)
